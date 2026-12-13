@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeyBoard-Codes</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid white;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 70vh;
+        max-width: 100%;
+        background-color: black;
+        margin: 100px;
+        color: white;
+      }
+      .color {
+        color: white;
+        font-size: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="insert">
+      <div>Press the key and watch magic</div>
+    </div>
+  </body>
+  <script>
+    const key = document.querySelector("#insert");
+    window.addEventListener("keydown", function (e) {
+      key.innerHTML = `<div class = "color">
+        <table>
+  <tr>
+    <th>Key</th>
+    <th>KeyCode</th>
+    <th>Code</th>
+  </tr>
+  <tr>
+    <td>${e.key === " " ? "Space" : e.key}</td>
+    <td>${e.keyCode}</td>
+    <td>${e.code}</td>
+  </tr>
+
+</table>
+            </div>`;
+    });
+  </script>
+</html>
